@@ -2,11 +2,12 @@
 
 A tool that turns a scored lead into a specific, defensible first line for outreach — built for startups and SMB go-to-market teams who don't have time for generic templates.
 
-**Companion repo:** [icp-ideal-customer-profile-gem](https://github.com/zSofisticated/icp-ideal-customer-profile-gem)
+**Companion repos:** [icp-ideal-customer-profile-gem](https://github.com/zSofisticated/icp-ideal-customer-profile-gem) · [positioning-messaging-gem](https://github.com/zSofisticated/positioning-messaging-gem)
 
 Use them together:
-1. **ICP Gem** → defines who's worth pursuing, scores any lead on Fit + Intent, gives a GO / NOT YET / NO-GO recommendation.
-2. **Cold Outreach Personalizer (this repo)** → takes a GO lead and drafts 3+ personalized first-line variants, each tied to a real signal (LinkedIn, company site, trigger event) and tagged by channel (LinkedIn DM, cold email, warm intro).
+1. **Positioning & Messaging Gem** → defines the actual message: a stress-tested positioning statement and value pillars, checked against real competitive alternatives, not internal opinion.
+2. **ICP Gem** → defines who's worth pursuing, scores any lead on Fit + Intent, gives a GO / NOT YET / NO-GO recommendation.
+3. **Cold Outreach Personalizer (this repo)** → takes a GO lead and drafts 3+ personalized first-line variants, each tied to a real signal and the positioning statement's differentiator, tagged by channel (LinkedIn DM, cold email, warm intro).
 
 The Personalizer will not write copy for a lead that hasn't cleared the ICP Gem's Fit/Intent gate — that refusal is intentional. Personalized copy on a bad-fit lead doesn't fix a targeting problem, it just makes a bad list feel more efficient.
 
@@ -47,7 +48,3 @@ python outreach_personalizer.py
 ## Who this is for
 
 Built for solo consultants, startup founders, and SMB marketing/sales teams doing their own outreach — not enterprise sales ops with a dedicated tooling budget. No CRM integration required; it works from whatever signal you can gather by hand or copy-paste.
-
-## License
-
-MIT — free to fork, adapt, and use in your own consulting or GTM practice.
