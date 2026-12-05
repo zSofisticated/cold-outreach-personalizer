@@ -2,7 +2,7 @@
 
 A tool that turns a scored lead into a specific, defensible first line for outreach — built for startups and SMB go-to-market teams who don't have time for generic templates.
 
-**Companion repos:** [icp-ideal-customer-profile-gem](https://github.com/zSofisticated/icp-ideal-customer-profile-gem) · [positioning-messaging-gem](https://github.com/zSofisticated/positioning-messaging-gem)
+**Companion repos:** [icp-ideal-customer-profile-gem](https://github.com/zSofisticated/icp-ideal-customer-profile-gem) · [positioning-messaging-gem](https://github.com/zSofisticated/positioning-messaging-gem) · [value-proposition-gem](https://github.com/zSofisticated/value-proposition-gem)
 
 Use them together:
 1. **Positioning & Messaging Gem** → defines the actual message: a stress-tested positioning statement and value pillars, checked against real competitive alternatives, not internal opinion.
