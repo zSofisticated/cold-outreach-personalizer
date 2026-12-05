@@ -48,3 +48,10 @@ python outreach_personalizer.py
 ## Who this is for
 
 Built for solo consultants, startup founders, and SMB marketing/sales teams doing their own outreach — not enterprise sales ops with a dedicated tooling budget. No CRM integration required; it works from whatever signal you can gather by hand or copy-paste.
+
+---
+
+## About
+
+Built by **Zsofia Raffa** — GTM and AI growth expert with 15+ years of B2B marketing experience across EMEA.
+[zsofisticated.com](https://zsofisticated.com) · [LinkedIn](https://www.linkedin.com/in/zsofia-raffa)
